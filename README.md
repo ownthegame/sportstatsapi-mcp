@@ -36,6 +36,7 @@ Sign in with your SportStatsAPI account (OAuth; clients such as Claude ask when 
 | `get_transfers` | Soccer transfers |
 | `get_bracket` | Cup knock-outs and tennis draws |
 | `get_races`, `get_race`, `get_race_briefing`, `find_horses`, `get_runner_form`, `get_racing_stats` | Horse racing: race cards, results, form and statistics |
+| `get_mma_events`, `get_mma_event`, `get_mma_fighter`, `get_boxing_events`, `get_boxing_event`, `get_boxing_fighter`, `get_golf_tournaments`, `get_golf_leaderboard`, `get_golf_player`, `get_snooker_darts_tournaments`, `get_snooker_darts_tournament`, `get_snooker_darts_player` | MMA, boxing, golf, snooker and darts: events and tournaments, fight cards and leaderboards, fighters and players |
 
 The full, current list of tools: https://mcp.sportstatsapi.com/.well-known/mcp.json
 
