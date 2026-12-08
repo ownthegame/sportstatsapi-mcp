@@ -1,6 +1,6 @@
 # SportStatsAPI MCP server
 
-Sports data for AI assistants and agents: fixtures, live scores, results, standings, lineups and verified match facts in five languages (English, German, Spanish, Italian, French) for soccer, basketball, tennis, hockey, baseball, American football, handball, volleyball, cricket and horse racing, in thousands of competitions down to lower leagues such as the German Regionalliga and Oberliga. `list_sports` gives the current sports and how many competitions each has; the live counts are on https://sportstatsapi.com/.
+Sports data for AI assistants and agents: fixtures, live scores, results, standings, lineups and verified match facts in five languages (English, German, Spanish, Italian, French), from top leagues down to lower leagues such as the German Regionalliga and Oberliga, plus horse racing. The sports change over time, so this page does not list them: `list_sports` returns the current sports and their competitions, and https://sportstatsapi.com/pricing/ says which sports each plan includes.
 
 The server is hosted; there is nothing to install.
 
@@ -11,17 +11,17 @@ The server is hosted; there is nothing to install.
 
 ## Access
 
-Sign in with your SportStatsAPI account (OAuth; clients such as Claude ask when you connect) or send an API key as `Authorization: Bearer <key>`. A free account works; plans at https://sportstatsapi.com/pricing/. `list_sports` and `find_leagues` work without an account.
+Sign in with your SportStatsAPI account (OAuth; clients such as Claude ask when you connect) or send an API key as `Authorization: Bearer <key>`. A free account works (non-commercial, with the credit line "Data: SportStatsAPI"; from 1 January 2027 it sees matches from 3 days back to 3 days ahead, without live scores). What each plan includes: https://sportstatsapi.com/pricing/. `list_sports` and `find_leagues` work without an account. A tool asked for something outside the account's plan answers with what is not included.
 
 ## Tools
 
 | Tool | What it gives |
 |---|---|
-| `list_sports` | Sports and how many competitions each has |
+| `list_sports` | The current sports and how many competitions each has |
 | `find_leagues` | Competitions by name or country, with their ids |
 | `find_teams` | Teams by name |
 | `get_matches` | Fixtures and results by day or date range, optionally of one league; TV channels and highlights where known |
-| `get_live_matches` | Matches in play now, with score and minute |
+| `get_live_matches` | Matches in play now, with score and minute (Free until 31 December 2026; from 1 January 2027 Basic or a paid plan) |
 | `get_match` | One match: score, status, events, venue, referee, TV channels, highlights |
 | `get_match_details` | Statistics or box score, lineups, injuries, play-by-play |
 | `get_summary` | Ready paragraphs on a match, team, league or player, from our data only |
@@ -37,7 +37,7 @@ Sign in with your SportStatsAPI account (OAuth; clients such as Claude ask when 
 | `get_bracket` | Cup knock-outs and tennis draws |
 | `get_races`, `get_race`, `get_race_briefing`, `find_horses`, `get_runner_form`, `get_racing_stats` | Horse racing: race cards, results, form and statistics |
 
-The full, current list: https://mcp.sportstatsapi.com/.well-known/mcp.json
+The full, current list of tools: https://mcp.sportstatsapi.com/.well-known/mcp.json
 
 Facts only, no predictions.
 
@@ -62,6 +62,10 @@ npx -y mcp-remote@0.1.29 https://mcp.sportstatsapi.com/mcp --transport http-only
 ## Images
 
 Team logos, competition logos and player photos are provided to identify teams, competitions and players. Rights stay with the leagues, clubs and players; you need their permission before using these images.
+
+## Licence
+
+The files in this repository are MIT licensed, copyright Modulout LLC (SportStatsAPI). The SportStatsAPI service and its data are not: they are used under https://sportstatsapi.com/legal/terms/.
 
 ## Contact
 
