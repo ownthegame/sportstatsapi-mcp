@@ -14,13 +14,18 @@ The server is hosted; there is nothing to install.
 
 Sign in with your SportStatsAPI account (OAuth; clients such as Claude ask when you connect) or send an API key as `Authorization: Bearer <key>`. A free account works (non-commercial, with the credit line "Data: SportStatsAPI"; from 1 January 2027 it sees matches from 3 days back to 3 days ahead, without live scores). What each plan includes: https://sportstatsapi.com/pricing/. `list_sports` and `find_leagues` work without an account. A tool asked for something outside the account's plan answers with what is not included.
 
+A prepaid (pay-as-you-go) key from card credits works too: each tool call is charged from its balance at the per-call price (https://sportstatsapi.com/docs/pay-per-call/). With OAuth, a connection uses the prepaid key only when you choose it on the sign-in page or it is the account's only key.
+
 ## Tools
+
+37 tools, all read-only.
 
 | Tool | What it gives |
 |---|---|
 | `list_sports` | The current sports and how many competitions each has |
 | `find_leagues` | Competitions by name or country, with their ids |
 | `find_teams` | Teams by name |
+| `find_players` | Players by name in team sports, with their ids |
 | `get_matches` | Fixtures and results by day or date range, optionally of one league; TV channels and highlights where known |
 | `get_live_matches` | Matches in play now, with score and minute (Free until 31 December 2026; from 1 January 2027 Basic or a paid plan) |
 | `get_match` | One match: score, status, events, venue, referee, TV channels, highlights |
@@ -30,7 +35,7 @@ Sign in with your SportStatsAPI account (OAuth; clients such as Claude ask when 
 | `get_team_briefing` | A team's form, streaks, table place, last and next match |
 | `get_facts` | A match's or team's fact sentences, most important first |
 | `get_league_facts` | What finished matches changed in a league |
-| `get_h2h` | Head-to-head of two teams over every meeting in our data |
+| `get_h2h` | Head-to-head of two teams over every meeting in our data. Not on Free; without Insights the results without facts (Basic: the current season's meetings; One sport and All sports: every meeting); the facts need Insights. Prepaid keys: `results_only` for the cheaper results-only answer |
 | `get_standings` | League table, its history and season statistics |
 | `get_team` | Team profile, squad, next matches |
 | `get_player` | Player profile and season statistics |
