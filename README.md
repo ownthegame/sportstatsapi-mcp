@@ -12,7 +12,7 @@ The server is hosted; there is nothing to install.
 
 ## Access
 
-Sign in with your SportStatsAPI account (OAuth; clients such as Claude ask when you connect) or send an API key as `Authorization: Bearer <key>`. A free account works (non-commercial, with the credit line "Data: SportStatsAPI"; from 1 January 2027 it sees matches from 3 days back to 3 days ahead, without live scores). What each plan includes: https://sportstatsapi.com/pricing/. `list_sports` and `find_leagues` work without an account. A tool asked for something outside the account's plan answers with what is not included.
+Sign in with your SportStatsAPI account (OAuth; clients such as Claude ask when you connect) or send an API key as `Authorization: Bearer <key>`. A free account works (non-commercial, with the credit line "Data: SportStatsAPI"; it sees matches from 3 days back to 3 days ahead, without live scores). What each plan includes: https://sportstatsapi.com/pricing/. `list_sports` and `find_leagues` work without an account. A tool asked for something outside the account's plan answers with what is not included.
 
 A prepaid (pay-as-you-go) key from card credits works too: each tool call is charged from its balance at the per-call price (https://sportstatsapi.com/docs/pay-per-call/). With OAuth, a connection uses the prepaid key only when you choose it on the sign-in page or it is the account's only key.
 
@@ -27,7 +27,7 @@ A prepaid (pay-as-you-go) key from card credits works too: each tool call is cha
 | `find_teams` | Teams by name |
 | `find_players` | Players by name in team sports, with their ids |
 | `get_matches` | Fixtures and results by day or date range, optionally of one league; TV channels and highlights where known |
-| `get_live_matches` | Matches in play now, with score and minute (Free until 31 December 2026; from 1 January 2027 Basic or a paid plan) |
+| `get_live_matches` | Matches in play now, with score and minute (Basic or a paid plan; not on Free) |
 | `get_match` | One match: score, status, events, venue, referee, TV channels, highlights |
 | `get_match_details` | Statistics or box score, lineups, injuries, play-by-play |
 | `get_summary` | Ready paragraphs on a match, team, league or player, from our data only |
